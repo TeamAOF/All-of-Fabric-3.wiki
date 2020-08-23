@@ -8,3 +8,6 @@ some things to remember.
 * Most fabric mods are bleeding edge, this means there will be bugs. **Report these bugs to the mod author**, _as we do not create the mods_.
 
 more to come, this is more of a marker page for now
+
+
+this wiki is under license with the [Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/)
