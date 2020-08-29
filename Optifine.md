@@ -11,7 +11,7 @@ Sodium is a free and open source fabric mod made by JellySquid that drastically 
 **Canvas** https://www.curseforge.com/minecraft/mc-mods/canvas-renderer
 Canvas focuses the use of shaders to improve the visual appearance of the game along with providing performance improvements. (Incompatible with Sodium)
 
- 
+
 **Ok Zoomer** - _Ok Zoomer is in the Aof3 modpack_
 a great replacement to Optifine's much loved zoom feature. They provide more options than optifine's zoom functionality.
  
