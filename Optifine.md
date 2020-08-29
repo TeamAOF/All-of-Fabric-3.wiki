@@ -19,6 +19,6 @@ a great replacement to Optifine's much loved zoom feature. They provide more opt
 **LambDynamicLights** https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights
 LambDynamicLights adds dynamic lights to Minecraft similar to Optifine's.
 
- 
+
 **Lithium and Phosphor** - *this is already in the aof3 modpack*
 Lithium provides a great improvement to server performance while Phosphor targets lighting performance. Both mods can be installed on the client or the server and are also made by Jelly Squid.
