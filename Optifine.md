@@ -2,23 +2,25 @@
 
 For those who ask about optifine. The project that allowed optifine to work with fabric "Optifabric" is no longer being worked on. However, they do have a list of great mods that replace and supersede optifine. Below I am putting some excerpts from the optifabric page. https://www.curseforge.com/minecraft/mc-mods/optifabric
 
+***
+
 **THERE ARE NO SHADERS FOR FABRIC.** The closest you will get is Canvas, however it and Sodium can sometimes cause certain mods to render incorrectly, so use at your own risk.
 
-**Sodium** https://www.curseforge.com/minecraft/mc-mods/sodium
+**Sodium** https://www.curseforge.com/minecraft/mc-mods/sodium - _Can be used on client or server_
 Sodium is a free and open source fabric mod made by JellySquid that drastically increases the performance of Minecraft. Sodium utilizes modern rendering techniques along with a range of other optimizations. More more information can be found on the download page linked.
 
 
-**Canvas** https://www.curseforge.com/minecraft/mc-mods/canvas-renderer
+**Canvas** https://www.curseforge.com/minecraft/mc-mods/canvas-renderer - _Client Side_
 Canvas focuses the use of shaders to improve the visual appearance of the game along with providing performance improvements. (Incompatible with Sodium)
 
 
-**Ok Zoomer** - _Ok Zoomer is in the Aof3 modpack_
+**Ok Zoomer** - Ok Zoomer is in the Aof3 modpack
 a great replacement to Optifine's much loved zoom feature. They provide more options than optifine's zoom functionality.
  
 
-**LambDynamicLights** https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights
+**LambDynamicLights** https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights - _Client Side_
 LambDynamicLights adds dynamic lights to Minecraft similar to Optifine's.
 
 
-**Lithium and Phosphor** - *this is already in the aof3 modpack*
+**Lithium and Phosphor** - *this is already in the aof3 modpack* _Can be Client or Server Side_
 Lithium provides a great improvement to server performance while Phosphor targets lighting performance. Both mods can be installed on the client or the server and are also made by Jelly Squid.
