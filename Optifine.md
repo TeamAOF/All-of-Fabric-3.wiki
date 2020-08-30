@@ -7,7 +7,7 @@ For those who ask about optifine. The project that allowed optifine to work with
 **THERE ARE NO SHADERS FOR FABRIC.** The closest you will get is Canvas, however it and Sodium can sometimes cause certain mods to render incorrectly, so use at your own risk.
 
 
-**Sodium** https://www.curseforge.com/minecraft/mc-mods/sodium - [_Can be used on client or server_]  
+**Sodium** https://www.curseforge.com/minecraft/mc-mods/sodium - [_Client Side_]  
 Sodium is a free and open source fabric mod made by JellySquid that drastically increases the performance of Minecraft. Sodium utilizes modern rendering techniques along with a range of other optimizations. More more information can be found on the download page linked.
 
 
