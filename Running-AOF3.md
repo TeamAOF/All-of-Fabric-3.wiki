@@ -18,7 +18,7 @@ Most often, the wrong java version is being used or architecture. Follow the tut
 *  [Fabric Java tutorial for mac](https://fabricmc.net/wiki/player:tutorials:java:mac)
 
 
-The next most common problem is how much RAM is allocated to minecraft. `We suggest setting around 5G`, any more than that and garbage collection can become an issue, any less and your game may not have enough RAM to run correctly.
+The next most common problem is how much RAM is allocated to minecraft. `We suggest setting around 4G to 5G`, any more than that and garbage collection can become an issue, any less and your game may not have enough RAM to run correctly.
 
 * [Adjusting RAM Settings in Twitch](https://i.imgur.com/b76YS8s.png)
 
