@@ -31,4 +31,4 @@ You may need to scroll down a bit.
 8. To the right choose `Browse`
 9. Navigate to the downloaded zip from curseforge and select it and click `open` then `ok`.
 
-Everything should download automatically. Be sure to double check you RAM Settings as well.
+Everything should download automatically and you should see a new entry in multimc. [Be sure to double check you RAM Settings as well.](https://github.com/TeamAOF/All-of-Fabric-3/wiki/Running-AOF3)
